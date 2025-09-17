@@ -52,6 +52,11 @@ func operator(x int, y int, f func(int, int) int) int {
 	return f(x, y)
 }
 
+//init function
+func init() {
+	fmt.Println("I am from init function")
+}
+
 func main() {
 	normal()
 	fmt.Println("Addition: ", add(12, 4))
